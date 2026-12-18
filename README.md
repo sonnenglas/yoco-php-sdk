@@ -1,5 +1,7 @@
 # yoco-php-sdk
 
+Maintained by [Przemek Peron](https://github.com/przemekperon).
+
 Framework-agnostic PHP SDK for the [Yoco](https://www.yoco.com/za/) Online (Checkout)
 Payment API, with first-class support for Standard Webhooks signature verification.
 
